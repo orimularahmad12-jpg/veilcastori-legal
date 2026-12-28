@@ -3,24 +3,139 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Veilcastori Studio</title>
+  <title>Veilcastori Studio — Official Creator Video &amp; Publishing Workflow</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; }
-    h1 { color: #0284c7; }
-    a { color: #0284c7; }
-    .card { border: 1px solid #cbd5e1; border-radius: 12px; padding: 20px; margin-top: 20px; background: #f8fafc; }
+    :root {
+      --bg: #070d1a;
+      --card: #0f172a;
+      --border: rgba(56, 189, 248, 0.25);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --pink: #ec4899;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #0c213f, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; color: #fff; }
+    .badge {
+      font-size: 12px; padding: 4px 10px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid var(--border); color: var(--accent);
+    }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .hero { padding: 40px 0 28px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.2; margin: 0 0 14px; color: #fff; }
+    .hero p { font-size: 17px; color: var(--muted); max-width: 720px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 10px;
+      text-decoration: none; font-weight: 700; font-size: 14px;
+    }
+    .btn-primary { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; }
+    .btn-ghost { background: rgba(15, 23, 42, 0.85); border: 1px solid var(--border); color: var(--text); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px; margin-top: 24px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 17px; color: #fff; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .section-title { margin: 40px 0 12px; font-size: 22px; color: #fff; }
+    .flow-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .flow-list li {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px 16px; font-size: 14.5px;
+    }
+    .flow-list strong { color: var(--accent); }
+    footer {
+      margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      font-size: 13.5px; color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
-  <h1>Veilcastori Studio</h1>
-  <p>Personal creator workflow tool for editing, reviewing, and publishing original fishing &amp; educational short videos to official <strong>@veilcastori</strong> social channels.</p>
-  <div class="card">
-    <h2>Legal &amp; Policies</h2>
-    <ul>
-      <li><a href="./terms.html">Terms of Service</a></li>
-      <li><a href="./privacy.html">Privacy Policy</a></li>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span>🎣 Veilcastori Studio</span>
+        <span class="badge">Creator Workflow App</span>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#tiktok-integration">TikTok Integration</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Creator-Controlled Video Editing, Subtitling &amp; Direct Publishing</h1>
+      <p>
+        Veilcastori Studio is a dedicated desktop &amp; web creator studio built for the official
+        <strong>@veilcastori</strong> fishing &amp; conservation channels. It streamlines raw action-camera
+        editing, dual-language captioning, AI content disclosure, and direct publishing to TikTok,
+        YouTube Shorts, and Instagram Reels.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#tiktok-integration">View API Workflow</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@veilcastori" target="_blank" rel="noopener">Official @veilcastori TikTok</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@veilcastori" target="_blank" rel="noopener">Official @veilcastori YouTube</a>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="features">Core Studio Capabilities</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🎬 5-Act Documentary &amp; Shorts</h3>
+        <p>Turns raw GoPro &amp; 360° fishing footage into structured 16:9 documentaries and vertical 9:16 highlight Shorts with local FFmpeg rendering.</p>
+      </div>
+      <div class="card">
+        <h3>💬 Synced Dual Subtitles</h3>
+        <p>Generates, edits, and burns crisp English &amp; Indonesian subtitles (.srt / WebVTT) with real-time preview before any upload.</p>
+      </div>
+      <div class="card">
+        <h3>🤖 Transparent AI Disclosure</h3>
+        <p>Educational 10-second animations are explicitly flagged with <code>is_aigc</code> / synthetic-media disclosures and reviewed manually before publishing.</p>
+      </div>
+      <div class="card">
+        <h3>🛡️ Explicit Approval Gate</h3>
+        <p>Zero blind auto-posting: every video, title, caption, hashtag set, and privacy level is inspected and approved by the creator first.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="tiktok-integration">How TikTok Login Kit &amp; Content Posting API Work</h2>
+    <ul class="flow-list">
+      <li><strong>Step 1 — OAuth 2.0 PKCE Login (user.info.basic):</strong> The creator connects their <strong>@veilcastori</strong> TikTok account inside the Studio's OAuth panel and verifies the active account identity and token health.</li>
+      <li><strong>Step 2 — Manual Preview &amp; Metadata Review:</strong> The creator previews the rendered MP4 video, edits the TikTok caption, hashtags, privacy level, and AI-generated toggle inside the Studio dashboard.</li>
+      <li><strong>Step 3 — Explicit Direct Post (video.upload &amp; video.publish):</strong> When the creator clicks <em>Approve &amp; Publish</em>, Veilcastori Studio uploads the approved MP4 via TikTok's official <code>FILE_UPLOAD</code> endpoint with the creator's exact caption and settings, then displays live per-platform upload status.</li>
     </ul>
-    <p>Official Channel: <a href="https://www.youtube.com/@veilcastori">@veilcastori on YouTube</a> | <a href="https://www.instagram.com/veilcastori/">@veilcastori on Instagram</a></p>
+
+    <footer>
+      <div>© 2026 Veilcastori Studio • Official Creator Channel: <a href="https://www.instagram.com/veilcastori/" target="_blank" rel="noopener">@veilcastori</a></div>
+      <div>
+        <a href="./terms.html">Terms of Service</a> ·
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
   </div>
 </body>
 </html>
